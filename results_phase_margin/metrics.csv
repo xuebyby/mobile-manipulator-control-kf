@@ -1,0 +1,17 @@
+﻿scenario,method,success,base_length_m,joint_motion_rad,min_clearance_m,simulated_time_s,planning_time_ms,candidate_pairs,feasible_pairs,score,reason,saved_time_s,concurrent_time_s,overlap_windows,retiming_time_ms
+open_floor,baseline,True,7.349626,11.499935,0.68,18.264629,103.039,1,1,9.660579,,,,,
+open_floor,coupled,True,7.234425,8.432908,0.68,15.633398,2231.485,992,992,8.993312,,,,,
+open_floor,sequential,True,7.349626,11.499935,0.68,18.264629,2176.245,31,31,9.660579,,,,,
+open_floor,overlap,True,7.234425,8.432908,0.68,12.29144,2251.451,992,992,8.993312,,3.341958,3.341958,3,19.966
+narrow_aisle,baseline,True,12.611564,10.52499,0.107607,24.791374,235.56,1,1,15.282439,,,,,
+narrow_aisle,coupled,True,12.720861,7.039709,0.107607,22.906016,12901.768,651,651,14.764386,,,,,
+narrow_aisle,sequential,True,12.495743,14.003182,0.117308,25.9071,8464.317,21,21,15.764516,,,,,
+narrow_aisle,overlap,True,12.720861,7.039709,0.107607,19.597484,12945.361,651,651,14.764386,,3.308532,3.308532,3,43.593
+occluded_dock,baseline,True,12.48616,13.788323,0.077005,24.602123,314.678,1,1,15.849097,,,,,
+occluded_dock,coupled,True,11.388966,14.671362,0.077001,23.24491,5295.859,153,153,14.910862,,,,,
+occluded_dock,sequential,True,12.477239,15.303651,0.077003,25.129935,7033.174,17,17,16.112941,,,,,
+occluded_dock,overlap,True,11.388966,14.671362,0.077,18.562832,5443.334,153,153,14.910862,,4.682078,4.682079,3,147.474
+blocked_passage,baseline,False,,,,,90.769,1,0,,最近停靠点之间没有可行底盘路线。,,,,
+blocked_passage,coupled,False,,,,,2776.533,992,0,,可操作停靠点之间没有可行底盘路线。,,,,
+blocked_passage,sequential,False,,,,,1284.685,31,0,,从所选取件停靠点无法到达可操作的放置停靠点。,,,,
+blocked_passage,overlap,False,,,,,2776.533,992,0,,可操作停靠点之间没有可行底盘路线。,,,0,0.0

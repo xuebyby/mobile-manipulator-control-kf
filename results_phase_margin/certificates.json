@@ -1,0 +1,38 @@
+[
+  {
+    "scene": "open_floor",
+    "method": "coupled",
+    "base_lower_m": 0.68,
+    "whole_lower_m": 0.68
+  },
+  {
+    "scene": "open_floor",
+    "method": "overlap",
+    "base_lower_m": 0.68,
+    "whole_lower_m": 0.68
+  },
+  {
+    "scene": "narrow_aisle",
+    "method": "coupled",
+    "base_lower_m": 0.10760687510899969,
+    "whole_lower_m": 0.10760687510899969
+  },
+  {
+    "scene": "narrow_aisle",
+    "method": "overlap",
+    "base_lower_m": 0.1076068751089998,
+    "whole_lower_m": 0.1076068751089998
+  },
+  {
+    "scene": "occluded_dock",
+    "method": "coupled",
+    "base_lower_m": 0.12120270054754223,
+    "whole_lower_m": 0.077153630972391
+  },
+  {
+    "scene": "occluded_dock",
+    "method": "overlap",
+    "base_lower_m": 0.12120270054754223,
+    "whole_lower_m": 0.07700003832317104
+  }
+]
